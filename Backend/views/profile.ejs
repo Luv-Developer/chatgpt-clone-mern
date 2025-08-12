@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel = "stylesheet" type = "text/css" href = "/stylesheets/profile.css">
+</head>
+<body>
+ <div class="particles" id="particles"></div>
+
+    <!-- Profile Container -->
+    <div class="profile-container">
+        <div class="profile-header">
+            <div class="profile-avatar">U</div>
+            <h1>Welcome <%= user.username  %></h1>
+            <p>Premium Member | ChatGPT Clone Assistant</p>
+        </div>
+        
+        <div class="profile-stats">
+            <div class="stat-item">
+                <div class="stat-value">1,248</div>
+                <div class="stat-label">Chats</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">87</div>
+                <div class="stat-label">Saved</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">5★</div>
+                <div class="stat-label">Rating</div>
+            </div>
+        </div>
+        
+        <div class="profile-actions">
+            <button class="profile-btn" id="logout-btn">
+                <i class="fas fa-sign-out-alt"></i> <a href = "/logout">Logout</a>
+                
+            </button>
+            <button class="profile-btn" id="homepage-btn">
+                <i class="fas fa-home"></i><a href = "/homepage">Homepage</a> 
+            </button>
+            <button class="profile-btn" id="start-btn">
+                <i class="fas fa-rocket"></i><a href = "/chat">Start Now</a>
+            </button>
+        </div>
+    </div>
+    <script src = "/javascripts/profile.js"></script>
+</body>
+</html>

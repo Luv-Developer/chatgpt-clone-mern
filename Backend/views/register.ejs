@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel = "stylesheet" type = "text/css" href = "/stylesheets/register.css">
+</head>
+<body>
+  <ul class="bubbles">
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+
+    <div class="register-container">
+        <h1>Create Account</h1>
+        <form action = "/register" method = "post">
+            <div class="input-group">
+                <input name = "username" type="text" id="username" placeholder=" " required minlength="3">
+                <i class="fas fa-user"></i>
+                <label for="username">Username</label>
+            </div>
+            <div class="input-group">
+                <input name = "email" type="email" id="email" placeholder=" " required>
+                <i class="fas fa-envelope"></i>
+                <label for="email">Email Address</label>
+            </div>
+            <div class="input-group">
+                <input name = "password" type="password" id="password" placeholder=" ">
+                <i class="fas fa-lock"></i>
+                <label for="password">Password</label>
+                <div class="strength-meter" data-strength="0"></div>
+                <div class="strength-text">Password strength: <span id="strength-text">none</span></div>
+            </div>
+            <button type="submit">Register</button>
+            <div class="login-link">
+                Already have an account? <a href="/login">Login</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
